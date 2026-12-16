@@ -25,18 +25,18 @@ body {
 .hz { font-family: "STKaiti", "KaiTi", "Kaiti SC", "楷体", "Noto Serif SC", serif; }
 .app { width: min(680px, 100%); }
 .brand { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--pink-800); font-weight: 800; margin-bottom: 10px; letter-spacing: .02em; }
-.brand .hz { font-size: 22px; }
+.brand .hz { font-size: 26px; }
 .card {
   background: linear-gradient(165deg, rgba(255,251,245,.95), rgba(253,242,248,.92));
   border: 1.5px solid rgba(249,168,212,.8); border-radius: 22px; padding: 18px 16px 20px;
   box-shadow: 0 12px 28px rgba(244,114,182,.16), inset 0 1px 0 rgba(255,255,255,.9);
 }
 .kicker { color: var(--pink-600); font-weight: 800; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; margin: 0 0 4px; text-align: center; }
-h1 { margin: 0 0 6px; color: var(--pink-800); font-size: clamp(20px, 4vw, 26px); text-align: center; }
+h1 { margin: 0 0 6px; color: var(--pink-800); font-size: clamp(22px, 4.5vw, 30px); text-align: center; }
 .lead { color: var(--ink-soft); text-align: center; margin: 0 0 12px; }
 .rule { background: #fff; border: 1.5px dashed var(--pink-300); border-radius: 14px; padding: 10px 14px; margin: 12px 0; line-height: 1.7; }
 .rule b { color: var(--pink-700); }
-.rule .hz { font-size: 20px; }
+.rule .hz { font-size: 30px; }
 .btn {
   appearance: none; border: none; cursor: pointer; font: inherit; font-weight: 800; color: #fff;
   background: linear-gradient(180deg, #f472b6, #db2777); border-radius: 14px; padding: 12px 22px;
@@ -52,16 +52,16 @@ h1 { margin: 0 0 6px; color: var(--pink-800); font-size: clamp(20px, 4vw, 26px);
 .meaning { text-align: center; font-weight: 700; color: var(--pink-800); font-size: 17px; margin: 4px 0 2px; }
 .sub { text-align: center; color: var(--ink-soft); font-size: 13.5px; margin-bottom: 10px; min-height: 20px; }
 .answer {
-  min-height: 74px; background: #fff; border: 2px dashed var(--pink-300); border-radius: 16px;
+  min-height: 92px; background: #fff; border: 2px dashed var(--pink-300); border-radius: 16px;
   padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; transition: background .2s, border-color .2s;
 }
 .answer.ok { background: var(--ok-bg); border: 2px solid #4ade80; }
 .answer.bad { background: var(--bad-bg); border: 2px solid #fb7185; }
 .answer .ph { color: #c9a3b8; font-size: 14px; }
-.pool { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; min-height: 56px; }
+.pool { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; min-height: 56px; }
 .tile {
-  appearance: none; font-family: "STKaiti", "KaiTi", "Kaiti SC", "楷体", "Noto Serif SC", serif; font-size: 26px; line-height: 1;
-  min-width: 52px; min-height: 52px; padding: 10px 14px; cursor: pointer; color: var(--pink-800);
+  appearance: none; font-family: "STKaiti", "KaiTi", "Kaiti SC", "楷体", "Noto Serif SC", serif; font-size: 40px; line-height: 1.1;
+  min-width: 68px; min-height: 68px; padding: 10px 16px; cursor: pointer; color: var(--pink-800);
   background: linear-gradient(180deg, #fffefb, #ffe4f1); border: 1.5px solid var(--pink-300); border-radius: 14px;
   box-shadow: 0 4px 10px rgba(244,114,182,.18); transition: transform .12s, box-shadow .12s;
 }
@@ -72,7 +72,7 @@ h1 { margin: 0 0 6px; color: var(--pink-800); font-size: clamp(20px, 4vw, 26px);
 .feedback { margin-top: 14px; border-radius: 14px; padding: 12px 14px; line-height: 1.65; }
 .feedback.ok { background: var(--ok-bg); color: var(--ok); }
 .feedback.bad { background: var(--bad-bg); color: var(--bad); }
-.feedback .hz { font-size: 24px; color: var(--ink); }
+.feedback .hz { font-size: 38px; line-height: 1.3; color: var(--ink); }
 .feedback .py { color: var(--ink-soft); font-size: 14px; }
 .feedback .note { color: var(--ink); font-size: 14px; margin-top: 4px; }
 .row { display: flex; gap: 10px; justify-content: center; margin-top: 16px; flex-wrap: wrap; }
@@ -81,7 +81,7 @@ h1 { margin: 0 0 6px; color: var(--pink-800); font-size: clamp(20px, 4vw, 26px);
 .review li { background: #fff; border: 1.5px solid var(--pink-200); border-radius: 12px; padding: 8px 12px; display: flex; gap: 10px; align-items: center; }
 .review li.ok { border-color: #86efac; } .review li.bad { border-color: #fda4af; }
 .review .mk { font-size: 18px; width: 24px; text-align: center; }
-.review .hz { font-size: 21px; }
+.review .hz { font-size: 30px; }
 .review small { display: block; color: var(--ink-soft); }
 [hidden] { display: none !important; }
 </style>
@@ -93,7 +93,7 @@ h1 { margin: 0 0 6px; color: var(--pink-800); font-size: clamp(20px, 4vw, 26px);
   <!-- Giới thiệu -->
   <section class="card" id="intro">
     <p class="kicker">Ngữ pháp · Bổ ngữ trạng thái</p>
-    <h1>Sắp xếp câu với <span class="hz">得</span></h1>
+    <h1>Sắp xếp câu với <span class="hz" style="font-size:1.5em">得</span></h1>
     <p class="lead">Chạm vào các từ theo đúng thứ tự để xếp thành câu hoàn chỉnh. Xếp xong hệ thống sẽ chấm ngay.</p>
     <div class="rule">
       <b>Cấu trúc:</b><br>
